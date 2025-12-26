@@ -1,0 +1,12 @@
+@use '../../styles/mixins' as m;
+@use '../../styles/variables' as v;
+@use 'sass:map';
+
+.layout {
+  padding: 1rem;
+  background-color: v.$color-bg-primary;
+  @include m.grid-base($gap: 0.5rem);
+  @include m.respond(tablet) {
+    grid-template-columns: 3fr 1fr;
+  }
+}

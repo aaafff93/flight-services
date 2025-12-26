@@ -1,0 +1,23 @@
+@use '../../styles/mixins' as m;
+
+.layout {
+  @include m.flex($justify: start);
+  padding: 0.5rem;
+  gap: 0.5rem;
+
+  .title {
+    @include m.text-style(title);
+  }
+
+  .total {
+    @include m.flex($direction: row);
+    gap: 0.5rem;
+    .text {
+      @include m.text-style(body);
+    }
+  }
+
+  .card {
+    width: 100%;
+  }
+}

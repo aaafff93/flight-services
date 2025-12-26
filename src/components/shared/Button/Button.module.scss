@@ -1,0 +1,16 @@
+@use '../../../styles/mixins' as m;
+@use '../../../styles/variables' as v;
+
+.button {
+  padding: 0.2rem 1rem;
+  @include m.text-style('body');
+  cursor: pointer;
+  background-color: v.$color-button-primary;
+  border: none;
+  border-radius: 0.5rem;
+
+  &:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+}

@@ -1,0 +1,32 @@
+$color-bg-primary: #141c39;
+$color-bg-secondary: #2d3f80;
+$color-text-primary: #ffffff;
+$color-text-secondary: #52fffb;
+$color-border-primary: #ffffff;
+$color-button-primary: #5f67fd;
+
+$text-variants: (
+        title: (
+                size: 1.125rem,
+                weight: 500,
+                color: $color-text-primary
+        ),
+        body: (
+                size: 1rem,
+                weight: 500,
+                color: $color-text-primary
+        ),
+        subtitle: (
+                size: 0.875rem,
+                weight: 400,
+                color: $color-text-secondary
+        )
+);
+
+$card-min-width: 280px;
+
+$breakpoints: (
+        mobile: 0,
+        tablet: 768px,
+        desktop: 1024px,
+);

@@ -1,0 +1,9 @@
+@use '../../styles/mixins' as m;
+
+.grid {
+  @include m.grid-auto($gap: 0.5rem);
+
+  .card {
+    height: 100%;
+  }
+}

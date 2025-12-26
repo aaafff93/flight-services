@@ -1,0 +1,9 @@
+@use '../../../styles/mixins' as m;
+
+.layout {
+  @include m.flex;
+
+  .text {
+    @include m.text-style(body);
+  }
+}
